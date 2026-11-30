@@ -28,7 +28,7 @@ test('el HTML contiene toda la declaración sin alterar textos', async ({ page, 
   await expect(page.locator('.principle-card')).toHaveCount(12);
   await expect(page.locator('.value-card')).toHaveCount(7);
   await expect(page.locator('.commitment-grid li')).toHaveCount(12);
-  await expect(page.locator('.principle-evidence')).toHaveCount(0);
+  await expect(page.locator('.principle-evidence')).toHaveCount(7);
 });
 
 test('portada responsive, sin desbordamientos ni errores JavaScript', async ({ page }, testInfo) => {
