@@ -178,9 +178,12 @@ html[data-theme='dark'] .icon-moon, html:not([data-theme='dark']) .icon-sun { di
 .principle-card summary { width: fit-content; color: var(--on-dark); font-weight: 600; cursor: pointer; }
 .principle-card details[open] summary { margin-bottom: 12px; }
 .principle-card :focus-visible { outline-color: var(--data); }
-.principle-evidence { display: grid; grid-template-columns: auto 1fr; gap: 0 14px; align-items: center; margin: 16px 0; padding: 14px; border: 1px dashed #ffffff30; border-radius: 12px; }
-.principle-evidence b { grid-row: span 2; color: var(--data); font-size: 34px; font-weight: 800; letter-spacing: -.03em; }
+.principle-evidence { display: grid; grid-template-columns: auto 1fr; gap: 4px 16px; align-items: center; margin: 20px 0 4px; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--data) 45%, transparent); border-left: 4px solid var(--data); border-radius: 12px; background: color-mix(in srgb, var(--data) 10%, transparent); }
+.principle-evidence b { grid-row: span 2; color: var(--data); font-size: clamp(38px, 4vw, 52px); font-weight: 800; letter-spacing: -.04em; line-height: 1; white-space: nowrap; }
+.principle-evidence span { color: var(--on-dark); font-size: 15px; font-weight: 600; line-height: 1.35; }
 .principle-evidence small { color: var(--on-dark-mute); font-size: 12px; }
+.principle-evidence a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+@media (max-width: 420px) { .principle-evidence { grid-template-columns: 1fr; } .principle-evidence b { grid-row: auto; } }
 
 .principles.is-pinned { overflow: hidden; }
 .principles.is-pinned .principles-track { width: max-content; height: 100vh; align-items: center; padding-block: 0; overflow: visible; }

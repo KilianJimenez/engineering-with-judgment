@@ -146,9 +146,12 @@ async function render(code) {
 
   const renderEvidence = (n) => {
     const data = evidence?.[n];
-    if (!data?.valor || !data?.texto || !data?.fuente) return '';
-    const source = data.url ? `<a href="${escape(data.url)}" target="_blank" rel="noopener noreferrer">${escape(data.fuente)}<span class="sr-only"> (${t.newTab})</span></a>` : escape(data.fuente);
-    return `<aside class="principle-evidence" aria-label="${t.evidence}"><b>${escape(data.valor)}</b><span>${escape(data.texto)}</span><small>${t.source}: ${source}</small></aside>`;
+    const localized = (value) => (value && typeof value === 'object' ? value[code] : value);
+    const text = localized(data?.texto);
+    const fuente = localized(data?.fuente);
+    if (!data?.valor || !text || !fuente) return '';
+    const source = data.url ? `<a href="${escape(data.url)}" target="_blank" rel="noopener noreferrer">${escape(fuente)}<span class="sr-only"> (${t.newTab})</span></a>` : escape(fuente);
+    return `<aside class="principle-evidence" aria-label="${t.evidence}"><b>${escape(data.valor)}</b><span>${escape(text)}</span><small>${t.source}: ${source}</small></aside>`;
   };
   const principleGroups = byH3(principios.tokens);
   const principiosHTML = `<section class="principles" id="${principios.id}" aria-labelledby="${principios.id}-title" data-principles>
@@ -166,8 +169,7 @@ async function render(code) {
           <h3 id="${id}-title"><span class="sr-only">${n}. </span>${escape(text)}</h3>
           ${quote ? parse([quote]) : ''}
           ${parse([body[firstParagraph]])}
-          ${renderEvidence(n)}
-          ${rest.length ? `<details><summary>${t.readMore}</summary>${parse(rest)}</details>` : ''}
+          ${rest.length || renderEvidence(n) ? `<details><summary>${t.readMore}</summary>${parse(rest)}${renderEvidence(n)}</details>` : ''}
         </article>`;
       }).join('')}
     </div>

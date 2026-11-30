@@ -1,7 +1,73 @@
 {
-  "_instrucciones": "Dato opcional que respalda cada principio. Deja null para no mostrar nada. Para publicarlo rellena { \"valor\": \"…\", \"texto\": \"…\", \"fuente\": \"…\", \"url\": \"https://…\" }: valor, texto y fuente son obligatorios; url es opcional. Usa solo datos reales y verificables.",
+  "_instrucciones": "Dato opcional que respalda cada principio; se muestra dentro del desplegable «Leer el principio completo». Deja null para no mostrar nada. Para publicarlo rellena { \"valor\": \"…\", \"texto\": { \"es\": \"…\", \"en\": \"…\" }, \"fuente\": \"…\", \"url\": \"https://…\" }: valor, texto y fuente son obligatorios (texto y fuente pueden ser una cadena o un objeto por idioma); url es opcional. Usa solo datos reales y verificables.",
   "principios": {
-    "1": null, "2": null, "3": null, "4": null, "5": null, "6": null,
-    "7": null, "8": null, "9": null, "10": null, "11": null, "12": null
+    "1": null,
+    "2": {
+      "valor": "78 %",
+      "texto": {
+        "es": "de los equipos sufre más incidentes con código de IA en producción, aunque el 94 % de sus líderes lo valoró mejor al revisarlo.",
+        "en": "of teams see more incidents once AI code ships, even though 94% of their leaders rated it higher at review."
+      },
+      "fuente": "New Relic, 2026 State of AI Coding",
+      "url": "https://newrelic.com/press-release/20260610"
+    },
+    "3": {
+      "valor": "9,6 %",
+      "texto": {
+        "es": "de los tests que generó la IA sin directrices resultaron útiles.",
+        "en": "of the tests AI generated without guidance turned out to be useful."
+      },
+      "fuente": "Stack Overflow Blog, «Your coding agent shouldn't grade its own homework» (2026)",
+      "url": "https://stackoverflow.blog/2026/11/13/your-coding-agent-shouldn-t-grade-its-own-homework"
+    },
+    "4": null,
+    "5": null,
+    "6": {
+      "valor": "81 %",
+      "texto": {
+        "es": "de los equipos ha integrado código de IA que no entendía del todo.",
+        "en": "of teams have merged AI-written code they didn't fully understand."
+      },
+      "fuente": "TestMu AI, State of AI in Quality Engineering 2026",
+      "url": "https://www.testmuai.com/research/state-of-ai-in-quality-engineering/"
+    },
+    "7": {
+      "valor": "45 %",
+      "texto": {
+        "es": "de los desarrolladores puede vincular la actividad de la IA con los cambios de código que produce. El resto no.",
+        "en": "of developers can trace AI activity to the code changes it produces. The rest cannot."
+      },
+      "fuente": "Qodo, State of AI Code Quality 2026",
+      "url": "https://www.qodo.ai/blog/state-of-ai-code-quality-report-2026/"
+    },
+    "8": {
+      "valor": "+54 %",
+      "texto": {
+        "es": "bugs por desarrollador con la adopción de IA, 9 puntos más que en el informe de 2025.",
+        "en": "bugs per developer with AI adoption, 9 points more than in the 2025 report."
+      },
+      "fuente": "Faros AI, AI Engineering Report 2026",
+      "url": "https://pages.faros.ai/hubfs/AI_Engineering_Report_2026_The_Acceleration_Whiplash_Faros.pdf"
+    },
+    "9": {
+      "valor": "74 %",
+      "texto": {
+        "es": "de los equipos ha revertido un cambio de IA cuyo fallo no detectaron sus tests unitarios.",
+        "en": "of teams have rolled back an AI change that broke in a way their unit tests didn't catch."
+      },
+      "fuente": "Checksum, State of AI Code in 2026",
+      "url": "https://checksum.ai/reports/state-of-ai-code-2026"
+    },
+    "10": null,
+    "11": {
+      "valor": "47 %",
+      "texto": {
+        "es": "de los equipos revisa el código con los mismos agentes de IA que lo escribieron.",
+        "en": "of teams review code with the same AI agents that wrote it."
+      },
+      "fuente": "LeadDev, AI Code Review Report 2026",
+      "url": "https://for.you.com/posts/ai-code-review-gap-developers-distrust-ai-code-but-skip-077bdcb4"
+    },
+    "12": null
   }
 }
